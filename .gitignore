@@ -1,0 +1,43 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+out/
+dist/
+.vite/
+
+# Environment variables (contains secrets)
+.env
+.env.*
+!.env.example
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Editor / IDE
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# TypeScript cache
+*.tsbuildinfo
+
+# Electron builder artifacts
+build/
+release/
+
+# Claude memory (not project source)
+.claude/
